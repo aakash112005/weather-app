@@ -1,0 +1,114 @@
+   <!DOCTYPE html>
+<html lang="en">
+  <head>
+     
+    <title>Weather App</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="./style.css" />
+
+  </head>
+  <body>
+
+    <div class="wrapper">
+
+      <!-- HEADINGS  -->
+      <h1>Weather App</h1>
+      <p class="searchweather">Search Weather</p>
+
+      <div class="container">
+        
+        <!-- INPUT FIELD  -->
+        <form class="formContainer" data-searchForm>
+          <input
+            type="text"
+            placeholder="Search for city..."
+            data-searchInput
+          />
+          <button class="btn" type="submit">
+            <img
+              src="./Images/search.png"
+              width="20"
+              height="20"
+              loading="lazy"
+            />
+          </button>
+        </form>
+
+
+       <!-- LOADING SECTION  -->
+        <div class="subContainer loadingContainer">
+          <img src="./Images/loading.gif" width="150" height="150" />
+          <p>Loading</p>
+        </div>
+
+      
+        <!-- OUTPUT/RESULT SECTION  -->
+        <div class="userInfoContainer subContainer">
+          <!-- NAME AND FLAG OF CITY  -->
+          <div class="name">
+            <p data-cityName></p>
+            <img data-countryFlag />
+          </div>
+           
+          <!-- WEATHER ICONS -->
+          <p data-weatherDesc></p>
+          <img data-weatherIcon />
+
+          <!-- TEMPERATURE OF CITY  -->
+          <p data-temp></p>
+
+
+          <div class="parameterContainer">
+           <!-- WIND SPEED -->
+            <div class="parameter">
+              <img src="Images/wind.png" alt="#" />
+              <p>windspeed</p>
+              <p class="parameterValue" data-windspeed></p>
+            </div>
+
+           <!-- HUMIDITY  -->
+            <div class="parameter">
+              <img src="Images/humidity.png" alt="#" />
+              <p>humidity</p>
+              <p class="parameterValue" data-humidity></p>
+            </div>
+
+        <!-- CLOUDS  -->
+            <div class="parameter">
+              <img src="Images/cloud.png" alt="#" />
+              <p>clouds</p>
+              <p class="parameterValue" data-clouds></p>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ERROR SECTION  -->
+        <div class="errorContainer subContainer">
+          <img src="./Images/not-found.png" data-errorImg />
+          <p data-errorText></p>
+          <button class="btn" data-errorButton>Retry Now</button>
+        </div>
+
+      </div>
+    </div>
+  </body>
+</html> 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
